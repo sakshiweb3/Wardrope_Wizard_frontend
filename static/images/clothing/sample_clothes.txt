@@ -1,0 +1,11 @@
+Please add real clothing images in this directory with the following naming convention:
+
+1. t-shirt_1.jpg
+2. dress_1.jpg
+3. blazer_1.jpg
+4. sweater_1.jpg
+5. blouse_1.jpg
+
+Images should be high-quality, clear photos of clothing items on a white or transparent background.
+Recommended image size: 800x1200 pixels
+Format: JPG or PNG
